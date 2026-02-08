@@ -1,0 +1,13 @@
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 2/7/2026, 6:17:23 PM
+================================================================
+[18:18:32][kachkar_adam] created admins file
+[18:19:51][kachkar_adam] Config changes: general.serverName, server.dataPath
+[18:19:51][kachkar_adam] Changing global/fxserver settings via setup stepper.
+[18:23:56][kachkar_adam] [kachkar_adam] executed "resart"
+[18:23:59][kachkar_adam] [kachkar_adam] executed "RESTART SERVER"
+[18:24:41][kachkar_adam] [kachkar_adam] executed "RESTART SERVER"
+[18:27:26][kachkar_adam] [kachkar_adam] executed "RESTART SERVER"
+[18:31:43][kachkar_adam] [kachkar_adam] executed "RESTART SERVER"
+[18:32:46][kachkar_adam] [kachkar_adam] executed "RESTART SERVER"
+[18:39:06][kachkar_adam] DM to "hafif.twitch": ntm
